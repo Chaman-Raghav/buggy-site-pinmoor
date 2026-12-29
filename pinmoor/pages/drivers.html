@@ -1,0 +1,16 @@
+<h1>Drivers</h1>
+<div class="grid-2">
+  <section class="card"><h2>Saved drivers</h2><ul id="dr-list" class="plain-list"></ul></section>
+  <form id="dr-form" class="card" novalidate>
+    <h2>Add a driver</h2>
+    <div class="field"><label for="dr-name">Full name</label><input id="dr-name" autocomplete="off" maxlength="60"></div>
+    <div class="field"><label for="dr-born">Date of birth</label><input id="dr-born" type="date"><p class="hint">Drivers must be 21 or over.</p></div>
+    <div class="field"><label for="dr-licence">Licence number</label><input id="dr-licence" autocomplete="off" maxlength="30"><p class="hint">16 letters and numbers, as printed on the licence.</p></div>
+    <div class="field-row">
+      <div class="field"><label for="dr-since">Licence held since</label><input id="dr-since" type="date"></div>
+      <div class="field"><label for="dr-expires">Licence expires</label><input id="dr-expires" type="date"></div>
+    </div>
+    <p id="dr-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn">Add driver</button>
+  </form>
+</div>

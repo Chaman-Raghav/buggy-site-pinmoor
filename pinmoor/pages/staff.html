@@ -1,0 +1,52 @@
+<h1>Branch desk</h1>
+<p id="sd-msg" class="msg" role="status"></p>
+<section id="sd-result" class="card" hidden></section>
+<section class="section">
+  <h2>Pick-ups today</h2>
+  <div class="table-wrap"><table class="table" aria-label="Pick-ups today">
+    <thead><tr><th>Booking</th><th>Customer</th><th>Car</th><th>Branch</th><th>Pick-up</th><th></th></tr></thead>
+    <tbody id="sd-pickups"></tbody></table></div>
+</section>
+<section class="section">
+  <h2>Out on hire</h2>
+  <div class="table-wrap"><table class="table" aria-label="Out on hire">
+    <thead><tr><th>Booking</th><th>Customer</th><th>Car</th><th>Return to</th><th>Due back</th><th></th></tr></thead>
+    <tbody id="sd-out"></tbody></table></div>
+</section>
+<section class="section grid-2">
+  <form id="gc-form" class="card" novalidate>
+    <h2>Goodwill credit</h2>
+    <p class="muted small">Up to £50 per hire, once, on an invoice that is still due.</p>
+    <div class="field"><label for="gc-invoice">Invoice</label><select id="gc-invoice"></select></div>
+    <div class="field"><label for="gc-amount">Amount (£)</label><input id="gc-amount" inputmode="decimal" autocomplete="off"></div>
+    <div class="field"><label for="gc-reason">Reason</label><input id="gc-reason" autocomplete="off" maxlength="200"></div>
+    <p id="gc-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn">Give credit</button>
+  </form>
+</section>
+<dialog id="pu-dialog" aria-labelledby="pu-title">
+  <h2 id="pu-title">Hand over</h2>
+  <p id="pu-about" class="muted"></p>
+  <div class="field"><label for="pu-odometer">Odometer (miles)</label><input id="pu-odometer" inputmode="numeric" autocomplete="off"></div>
+  <label class="check"><input type="checkbox" id="pu-licence"> I've seen the driver's licence (needed for every pick-up)</label>
+  <p id="pu-msg" class="msg error" role="alert"></p>
+  <div class="dialog-actions"><button type="button" class="btn btn-ghost" data-value="back">Back</button><button type="button" class="btn" data-value="save">Hand over car</button></div>
+</dialog>
+<dialog id="rt-dialog" aria-labelledby="rt-title">
+  <h2 id="rt-title">Take back</h2>
+  <p id="rt-about" class="muted"></p>
+  <div class="field-row">
+    <div class="field"><label for="rt-date">Returned on</label><input id="rt-date" type="date"></div>
+    <div class="field"><label for="rt-time">Returned at</label><input id="rt-time" type="time"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="rt-odometer">Odometer (miles)</label><input id="rt-odometer" inputmode="numeric" autocomplete="off"></div>
+    <div class="field"><label for="rt-fuel">Fuel level</label><select id="rt-fuel"></select></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="rt-damage">Damage charge (£)</label><input id="rt-damage" inputmode="decimal" autocomplete="off" value="0"></div>
+    <div class="field"><label for="rt-note">Damage note (staff only)</label><input id="rt-note" autocomplete="off" maxlength="500"></div>
+  </div>
+  <p id="rt-msg" class="msg error" role="alert"></p>
+  <div class="dialog-actions"><button type="button" class="btn btn-ghost" data-value="back">Back</button><button type="button" class="btn" data-value="save">Take car back</button></div>
+</dialog>

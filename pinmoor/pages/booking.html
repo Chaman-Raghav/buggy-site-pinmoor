@@ -1,0 +1,53 @@
+<p><a href="/bookings">← My bookings</a></p>
+<p id="loading" class="muted">Loading…</p>
+<div id="booking" hidden>
+  <div class="section-head"><h1 id="bd-title"></h1><span id="bd-status"></span></div>
+  <p id="bd-new" class="notice" hidden>Booked. We'll have the car ready for you.</p>
+  <div class="grid-2">
+    <div class="stack">
+      <section class="card">
+        <h2 id="bd-car"></h2>
+        <dl class="facts" id="bd-facts"></dl>
+        <div class="actions" id="bd-actions">
+          <button type="button" id="bd-ics" class="btn btn-ghost btn-small">Add to calendar</button>
+          <button type="button" id="bd-change" class="btn btn-ghost btn-small">Change dates</button>
+          <button type="button" id="bd-cancel" class="btn btn-danger btn-small">Cancel booking</button>
+        </div>
+        <p id="bd-msg" class="msg" role="status"></p>
+      </section>
+      <section class="card"><h2>Contact and driver</h2><dl class="facts" id="bd-contact"></dl></section>
+    </div>
+    <section class="card">
+      <h2>Price</h2>
+      <dl class="facts" id="bd-lines"></dl>
+      <dl class="facts"><div class="total"><dt>Total</dt><dd id="bd-total"></dd></div></dl>
+      <p id="bd-fee" class="notice" hidden></p>
+      <p id="bd-invoice" hidden></p>
+    </section>
+  </div>
+</div>
+<dialog id="bd-cancel-dialog" aria-labelledby="bd-cancel-title">
+  <h2 id="bd-cancel-title">Cancel this booking?</h2>
+  <p id="bd-cancel-text"></p>
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-ghost" data-value="back">Keep it</button>
+    <button type="button" class="btn btn-danger" data-value="cancel">Cancel booking</button>
+  </div>
+</dialog>
+<dialog id="bd-change-dialog" aria-labelledby="bd-change-title">
+  <h2 id="bd-change-title">Change dates</h2>
+  <p class="muted">Changes are free up to 3 days before the pick-up. We work the price out again for the new dates.</p>
+  <div class="field-row">
+    <div class="field"><label for="bd-from">Pick-up date</label><input id="bd-from" type="date"></div>
+    <div class="field"><label for="bd-from-time">Pick-up time</label><select id="bd-from-time"></select></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="bd-to">Return date</label><input id="bd-to" type="date"></div>
+    <div class="field"><label for="bd-to-time">Return time</label><select id="bd-to-time"></select></div>
+  </div>
+  <p id="bd-change-msg" class="msg error" role="alert"></p>
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-ghost" data-value="back">Back</button>
+    <button type="button" class="btn" data-value="save">Save dates</button>
+  </div>
+</dialog>

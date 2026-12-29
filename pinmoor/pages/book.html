@@ -1,0 +1,42 @@
+<h1>Book this car</h1>
+<p id="loading" class="muted">Loading…</p>
+<div id="book" class="grid-2" hidden>
+  <form id="bk-form" class="stack" novalidate>
+    <section class="card">
+      <h2 id="bk-car"></h2>
+      <p id="bk-about" class="muted"></p>
+      <dl class="facts"><div><dt>Pick-up</dt><dd id="bk-from"></dd></div><div><dt>Return</dt><dd id="bk-to"></dd></div></dl>
+    </section>
+    <section class="card">
+      <h2>Main driver</h2>
+      <div class="field"><label for="bk-driver">Driver</label><select id="bk-driver"></select>
+      <p class="hint">21 or over; 25 or over for SUV and Premium cars. Drivers aged 21 to 24 pay £12 a day, up to £120 a hire. <a href="/drivers">Manage drivers</a></p></div>
+    </section>
+    <section class="card">
+      <h2>Extras</h2>
+      <div class="field"><label for="bk-seats">Child seats (£6 a day each)</label><select id="bk-seats"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+      <label class="check"><input type="checkbox" id="bk-satnav"> Satnav, £4 a day</label>
+      <label class="check"><input type="checkbox" id="bk-extra"> Extra driver, £7 a day</label>
+      <label class="check"><input type="checkbox" id="bk-roof"> Roof box, £25 a hire</label>
+    </section>
+    <fieldset class="card">
+      <legend>Cover</legend>
+      <label class="check"><input type="radio" name="cover" value="basic" checked> Basic, included (£1,200 excess)</label>
+      <label class="check"><input type="radio" name="cover" value="plus"> Plus, £9 a day (£400 excess)</label>
+      <label class="check"><input type="radio" name="cover" value="zero"> Zero-excess, £15 a day</label>
+    </fieldset>
+  </form>
+  <section class="card">
+    <h2>Your price</h2>
+    <dl class="facts" id="bk-lines"></dl>
+    <dl class="facts"><div class="total"><dt>Total</dt><dd id="bk-total"></dd></div>
+      <div><dt>Refundable deposit</dt><dd id="bk-deposit"></dd></div></dl>
+    <p class="hint">You pay after the hire. The deposit is held at pick-up and released when the car is back.</p>
+    <form id="bk-promo-form" class="field section" novalidate><label for="bk-promo">Offer code</label>
+      <div class="row"><input id="bk-promo" autocomplete="off" maxlength="20"><button type="submit" class="btn btn-ghost">Apply</button></div>
+      <p id="bk-promo-msg" class="msg" role="status"></p></form>
+    <button type="button" id="bk-confirm" class="btn btn-block">Confirm booking</button>
+    <p id="bk-msg" class="msg error" role="alert"></p>
+  </section>
+</div>
+<section id="bk-problem" class="card" hidden><p id="bk-problem-text"></p><p><a class="btn" href="/search">Find a car</a></p></section>

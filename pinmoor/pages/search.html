@@ -1,0 +1,20 @@
+<h1>Find a car</h1>
+<form id="se-form" class="card search-form" novalidate>
+  <div class="field"><label for="se-branch">Pick-up branch</label><select id="se-branch"></select></div>
+  <div class="field"><label for="se-return">Return branch</label><select id="se-return"></select></div>
+  <div class="field"><label for="se-class">Class</label><select id="se-class"><option value="">Any class</option><option>Small</option><option>Family</option><option>Estate</option><option>SUV</option><option>Premium</option><option>Van</option></select></div>
+  <div class="field"><label for="se-seats">Seats</label><select id="se-seats"><option value="">Any</option><option value="5">5 or more</option><option value="7">7 or more</option></select></div>
+  <div class="field"><label for="se-from">Pick-up date</label><input id="se-from" type="date"></div>
+  <div class="field"><label for="se-from-time">Pick-up time</label><select id="se-from-time"></select></div>
+  <div class="field"><label for="se-to">Return date</label><input id="se-to" type="date"></div>
+  <div class="field"><label for="se-to-time">Return time</label><select id="se-to-time"></select></div>
+  <div class="field"><label for="se-gearbox">Gearbox</label><select id="se-gearbox"><option value="">Any</option><option>Automatic</option><option>Manual</option></select></div>
+  <button type="submit" class="btn">Search</button>
+  <p id="se-msg" class="msg" role="status"></p>
+</form>
+<p class="hint">A rental day is 24 hours from your pick-up time, with 59 minutes' grace at the end. Eastfell is closed on Sundays.</p>
+<section class="section">
+  <h2 id="se-count" aria-live="polite">Loading…</h2>
+  <div id="se-cars" class="car-list"></div>
+  <p class="center section"><button type="button" id="se-more" class="btn btn-ghost" hidden>Show more cars</button></p>
+</section>

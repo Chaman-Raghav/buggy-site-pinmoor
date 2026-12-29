@@ -1,0 +1,14 @@
+<h1>Points</h1>
+<div class="grid-2">
+  <div class="stack">
+    <section class="card"><h2>Your balance</h2><p class="big" id="pt-balance">–</p><p class="muted small">1 point for every whole £1 of the hire charge on completed hires.</p></section>
+    <form id="pt-form" class="card" novalidate>
+      <h2>Use points</h2>
+      <div class="field"><label for="pt-amount">Points to use</label><input id="pt-amount" inputmode="numeric" autocomplete="off" value="500"><p class="hint">500 points = a £10 voucher. Use them 500 at a time.</p></div>
+      <p id="pt-msg" class="msg" role="status"></p>
+      <button type="submit" class="btn">Get voucher</button>
+    </form>
+    <section class="card"><h2>Vouchers</h2><ul id="pt-vouchers" class="plain-list"></ul><p class="hint">Show the code at any branch desk.</p></section>
+  </div>
+  <section class="card"><h2>History</h2><ul id="pt-history" class="plain-list"></ul></section>
+</div>

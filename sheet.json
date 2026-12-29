@@ -1,0 +1,77 @@
+{
+  "title": "Pinmoor Car Hire",
+  "repo_url": "https://github.com/Chaman-Raghav/buggy-site-pinmoor",
+  "code_folder": "pinmoor/",
+  "logins_line": "Logins (password Pinmoor@2026): isla@pinmoor.test customer · tomas@pinmoor.test branch staff (same browser = same data).",
+  "default_login": "Isla (customer)",
+  "logins": {
+    "2": "Both",
+    "32": "Tomas (staff)",
+    "33": "Tomas (staff)",
+    "34": "Tomas (staff)",
+    "35": "Tomas (staff)",
+    "36": "Tomas (staff)",
+    "37": "Tomas (staff)",
+    "38": "Tomas (staff)",
+    "39": "Tomas (staff)"
+  },
+  "start_pages": {
+    "1": "/search",
+    "2": "/search",
+    "3": "/search",
+    "4": "/search",
+    "5": "/search",
+    "6": "/search",
+    "7": "/search",
+    "8": "/search",
+    "9": "/search",
+    "10": "/search",
+    "11": "/search",
+    "12": "/search",
+    "13": "/offers",
+    "14": "/search",
+    "15": "/search",
+    "16": "/search",
+    "17": "/bookings",
+    "18": "/booking?id=1053",
+    "19": "/booking?id=1054",
+    "20": "/booking?id=1056",
+    "21": "/booking?id=1056",
+    "22": "/booking?id=1051",
+    "23": "/booking?id=999",
+    "24": "/drivers",
+    "25": "/drivers",
+    "26": "/drivers",
+    "27": "/invoice?id=3034",
+    "28": "/invoices",
+    "29": "/points",
+    "30": "/points",
+    "31": "/settings",
+    "32": "/staff",
+    "33": "/staff",
+    "34": "/staff",
+    "35": "/staff",
+    "36": "/staff",
+    "37": "/fleet",
+    "38": "/fleet",
+    "39": "/reports",
+    "40": "/reports"
+  },
+  "what_it_is": "A demo car rental site (search, prices, bookings, drivers, invoices, points, branch desk, fleet, reports) with 40 functional bugs planted on purpose. Nothing on the site names or hints at a bug; the rules are published on /help and /offers.",
+  "logins_about": "Password Pinmoor@2026: isla@pinmoor.test (Isla Marsh, customer) · tomas@pinmoor.test (Tomas Reed, branch staff). Logging in as both in one browser shares the data.",
+  "example": "BUG-18 · Found by scanner? = Yes · notes = \"Dialog said 25%, the booking was charged 50%\" · Scan ID = 902",
+  "not_planted": [
+    [
+      "Console errors",
+      "400 on refused forms, 401 on a wrong password, 404 and a JavaScript error on an unknown booking (BUG-23), 403 on /staff as Isla."
+    ],
+    [
+      "Combined effects",
+      "BUG-07 also lowers seeded amounts that cover a Sunday; BUG-10 carries on to the booking and invoice; BUG-04 can list a car twice."
+    ],
+    [
+      "Dates",
+      "BUG-35 can't show at 4/8 or with a full tank. Seeded amounts depend on the weekday the session starts."
+    ]
+  ]
+}

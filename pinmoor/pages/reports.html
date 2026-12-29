@@ -1,0 +1,10 @@
+<h1>Reports</h1>
+<h2>Invoiced by month</h2>
+<div class="tiles" id="rp-months"></div>
+<section class="section">
+  <div class="section-head"><h2>All bookings</h2><button type="button" id="rp-csv" class="btn btn-ghost btn-small">Download CSV</button></div>
+  <div class="filters"><div class="field"><label for="rp-status">Status</label><select id="rp-status"><option value="">Any</option><option value="booked">Booked</option><option value="out">On hire</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select></div></div>
+  <div class="table-wrap"><table class="table" aria-label="All bookings">
+    <thead><tr><th>Booking</th><th>Customer</th><th>Car</th><th>Branch</th><th>Pick-up</th><th>Return</th><th>Status</th><th class="num">Total</th></tr></thead>
+    <tbody id="rp-rows"></tbody></table></div>
+</section>

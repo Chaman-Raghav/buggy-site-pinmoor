@@ -1,0 +1,26 @@
+<h1>Settings</h1>
+<div class="grid-2">
+  <div class="stack">
+    <form id="st-contact" class="card" novalidate>
+      <h2>Contact details</h2>
+      <div class="field"><label for="st-email">Email for confirmations</label><input id="st-email" type="email" autocomplete="off"></div>
+      <div class="field"><label for="st-phone">Mobile number</label><input id="st-phone" type="tel" autocomplete="off"></div>
+      <p id="st-contact-msg" class="msg" role="status"></p>
+      <button type="submit" class="btn">Save contact details</button>
+    </form>
+    <form id="st-messages" class="card" novalidate>
+      <h2>Messages</h2>
+      <label class="check"><input type="checkbox" id="st-reminders"> Text me a reminder the day before pick-up</label>
+      <label class="check"><input type="checkbox" id="st-news"> Email me offers</label>
+      <p id="st-messages-msg" class="msg" role="status"></p>
+      <button type="submit" class="btn">Save messages</button>
+    </form>
+  </div>
+  <form id="st-password" class="card" novalidate>
+    <h2>Password</h2>
+    <div class="field"><label for="st-current">Current password</label><input id="st-current" type="password" autocomplete="current-password"></div>
+    <div class="field"><label for="st-new">New password</label><input id="st-new" type="password" autocomplete="new-password"><p class="hint">At least 10 characters, including a number.</p></div>
+    <p id="st-password-msg" class="msg" role="status"></p>
+    <button type="submit" class="btn">Change password</button>
+  </form>
+</div>
